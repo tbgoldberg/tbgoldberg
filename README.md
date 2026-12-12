@@ -5,4 +5,4 @@
 * **Partner Onboarding & Compliance:** Built repeatable supplier/partner intake, risk, and TIN/VAT/banking compliance workflows in Graphite Connect while resolving cross-border payout escalations.
 * **Tooling & Automation:** Experienced with Graphite Connect, Workday, Excel, Atlassian, CODA, Cursor, and AI workflow automation to eliminate repetitive operational bottlenecks.
 
-📫 **Connect:** [LinkedIn]((https://www.linkedin.com/in/toddbgoldberg/))
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/toddbgoldberg/)
